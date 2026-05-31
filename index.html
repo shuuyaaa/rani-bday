@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Rani ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts untuk font yang romantis dan elegan -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Wadah untuk animasi hati melayang di latar belakang keseluruhan web -->
+    <div id="heartContainer"></div>
+
+    <!-- 1. HERO SECTION (Ucapan Ulang Tahun) -->
+    <section class="hero">
+        <!-- Wadah khusus animasi love bertebaran di landing page teratas -->
+        <div id="heroHearts"></div>
+
+        <div class="hero-content">
+            <h1 class="fade-in">Happy Birthday, Rani ✨</h1>
+            <!-- Teks p sengaja dikosongkan karena akan diketik otomatis oleh JavaScript -->
+            <p class="fade-in delay-1-custom"></p>
+            <a href="#gallery" class="scroll-btn fade-in delay-2">Scroll Down ❤️</a>
+        </div>
+    </section>
+
+    <!-- 2. MEMORY GALLERY (Tempat Foto) -->
+    <section id="gallery" class="gallery">
+        <h2>The Memories We Share</h2>
+        <p class="subtitle">Some made us laugh, some made us cry, but each one became a part of our story. May the good ones always stay closest to our hearts.</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/foto1.jpg" alt="Our Memory 1">
+                <div class="img-caption">📸 I really love this photo. We both look so genuinely happy here hehe 😊💖</div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/foto2.jpg" alt="Our Memory 2">
+                <div class="img-caption">🎂 This was taken on your birthday back in 2024 hehe. It's one of my favorite memories and will always be a special one to me 🎉🎈✨</div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/foto3.jpg" alt="Our Memory 3">
+                <div class="img-caption">🎬 This was the day we went to watch a movie together. It was after we broke up, and I kept trying to ask you out to watch one with me. In the end, I actually succeeded—yayyy! 🥹🎉🍿💕✨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THE PROPOSAL SECTION (Nembak & Kirim Email) -->
+    <section class="proposal">
+        <div class="proposal-card">
+            <h2>Aku Mau Konfes.</h2>
+            <p>
+                After everything we've been through—the good, the bad, and everything in between—I'd like one more chance to say what's in my heart.<br><br>
+                Ran, will you be my girlfriend, officially? ❤️🥹<br><br>
+                No drama, just us. Hehe, I really hope you'll say yes. ✨
+            </p>
+            <h3>Will you officially be my girlfriend? 🌹</h3>
+            
+            <!-- Integrasi Form ke Email via Web3Forms -->
+            <form id="proposalForm">
+                <!-- PENTING: Ganti VALUE di bawah ini dengan Access Key dari web3forms.com -->
+                <input type="hidden" name="access_key" value="MASUKKAN-KEY-WEB3FORMS-KAMU-DISINI">
+                <input type="hidden" name="subject" value="💝 RANI SAID YES! 💝">
+                <input type="hidden" name="answer" value="Yes, I officially will be your girlfriend! 🥰">
+
+                <div class="btn-group">
+                    <button type="submit" id="yesBtn">Yes, I will!</button>
+                    <button type="button" id="noBtn">No</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Success Overlay (Muncul setelah klik YES dan email terkirim) -->
+    <div id="successOverlay" class="overlay hidden">
+        <div class="overlay-content">
+            <h1>🎉 It's Official! 🎉</h1>
+            <p>You've made me the happiest person alive. I promise to cherish you, love you, and walk beside you through it all. ❤️</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
